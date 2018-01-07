@@ -14,3 +14,6 @@ required when using the --enable-lib-kpp configure option and the
 kcapi_kpp_* API calls.
 
 Note, the `kpp` patches go on top of the `asym` patches.
+
+WARNING: THESE PATCHES CONTAIN ERRORS ALLOWING USERS TO DoS THE KERNEL.
+THESE ERRORS ARE FIXED WITH THE 4.15 PATCHES.
